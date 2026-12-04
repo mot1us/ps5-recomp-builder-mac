@@ -1,0 +1,13 @@
+/.build/
+/dist/
+/work/
+.DS_Store
+__pycache__/
+*.pyc
+*.nup
+*.z64
+*.n64
+*.v64
+*.iso
+*.pkg
+eboot.bin

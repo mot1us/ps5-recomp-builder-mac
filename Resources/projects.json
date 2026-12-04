@@ -1,0 +1,103 @@
+[
+  {
+    "id": "longshot-oberon",
+    "name": "Longshot Oberon",
+    "game": "Ocarina of Time",
+    "repository": "rimidalv333/longshot-oberon",
+    "version": "3.0.0",
+    "asset": "longshot-oberon-3.0.0.zip",
+    "tag": "v3.0.0",
+    "sha256": "5196ae5915d37153e84fffe7eb91df898cef9c0c2f61a345b255a7dee1d68e5e",
+    "format": "zip",
+    "extensions": [
+      "nup"
+    ],
+    "inputHint": "Ocarina of Time for Switch 2, update 1.1.1 (.nup).",
+    "nupTitle": "0400486024DEC000",
+    "nupVersion": 131072,
+    "workingDirectory": "longshot_oberon",
+    "command": [
+      "bash",
+      "build.sh",
+      "{input}",
+      "--out",
+      "{output}"
+    ],
+    "artifactPath": "output/PPSA93339",
+    "kind": "title",
+    "titleID": "PPSA93339",
+    "requiredFiles": [
+      "image.bin",
+      "longshot_shaders.bin",
+      "prompts/External.bfotf",
+      "prompts/ps5/textures.bin",
+      "prompts/ps5/hint.bin"
+    ],
+    "mediaDestination": "homebrew/PPSA93339/oot.nup",
+    "install": "Copy homebrew/PPSA93339 to /data/homebrew/ using your PS5 homebrew file manager. Launch Longshot Oberon. The first launch prepares shaders and closes. Launch it again to play.",
+    "detail": "Base PS5 and Slim. Generates PlayStation button prompts from your game."
+  },
+  {
+    "id": "longshot-ps5",
+    "name": "Longshot PS5",
+    "game": "Ocarina of Time",
+    "repository": "heydemoura/PS5_Longshot",
+    "version": "0.1.3",
+    "asset": "LongshotPS5Builder-v0.1.3-x86_64.AppImage",
+    "tag": "v0.1.3",
+    "sha256": "0f855218af0a25f3e8aea62d1bb98d19b07585dbeb1ba20a87b21495cb74b3b8",
+    "format": "appImage",
+    "extensions": [
+      "nup"
+    ],
+    "inputHint": "Ocarina of Time for Switch 2, update 1.1.1 (.nup).",
+    "nupTitle": "0400486024DEC000",
+    "nupVersion": 131072,
+    "workingDirectory": "squashfs-root",
+    "command": [
+      "./AppRun",
+      "--cli",
+      "--game",
+      "{input}",
+      "--out",
+      "{output}",
+      "--model",
+      "{model}"
+    ],
+    "artifactPath": "output/PPSA99025",
+    "kind": "title",
+    "titleID": "PPSA99025",
+    "requiredFiles": [
+      "image.bin"
+    ],
+    "mediaDestination": "eglantineps5/roms/oot.nup",
+    "install": "Copy homebrew/PPSA99025 to /data/homebrew/ on the PS5. Copy the included eglantineps5/roms/oot.nup to /data/eglantineps5/roms/oot.nup. Then launch Longshot.",
+    "detail": "Builds a title for the base PS5, Slim, or Pro."
+  },
+  {
+    "id": "rush2",
+    "name": "Rush 2 Recompiled",
+    "game": "Rush 2: Extreme Racing USA",
+    "repository": "Marice/rush2-ps5",
+    "version": "00.003.000",
+    "asset": "Rush2Recompiled-PS5-00.003.000.zip",
+    "tag": "v00.003.000",
+    "sha256": "4293eb3f48cc42abc5bdc1baffb6246fc43705aa10446821a3c685b20300b453",
+    "format": "zip",
+    "extensions": [
+      "z64",
+      "n64",
+      "v64"
+    ],
+    "inputHint": "Rush 2: Extreme Racing USA, US Nintendo 64 release (.z64, .n64, or .v64).",
+    "n64SHA1": "01b0a31b1accc18061e8c85f6c5edf0dbd79f097",
+    "workingDirectory": ".",
+    "command": [],
+    "artifactPath": "project/PPSA69423",
+    "kind": "title",
+    "titleID": "PPSA69423",
+    "mediaDestination": "homebrew/PPSA69423/rush2-input.{ext}",
+    "install": "Copy homebrew/PPSA69423 to /data/homebrew/ on the PS5. Launch Rush 2 Recompiled. On first start, the port imports the ROM placed beside eboot.bin.",
+    "detail": "Prepares Marice’s prebuilt PS5 title with your US Nintendo 64 ROM."
+  }
+]

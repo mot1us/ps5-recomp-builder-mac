@@ -5,8 +5,8 @@
 <key>CFBundleName</key><string>PS5 Recomp Builder</string>
 <key>CFBundleDisplayName</key><string>PS5 Recomp Builder</string>
 <key>CFBundleExecutable</key><string>RecompBuilder</string>
-<key>CFBundleShortVersionString</key><string>0.1.0</string>
-<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1.1</string>
+<key>CFBundleVersion</key><string>2</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleIconFile</key><string>AppIcon</string>
 <key>LSMinimumSystemVersion</key><string>13.0</string>

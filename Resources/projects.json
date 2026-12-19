@@ -4,10 +4,10 @@
     "name": "Longshot Oberon",
     "game": "Ocarina of Time",
     "repository": "rimidalv333/longshot-oberon",
-    "version": "3.0.0",
-    "asset": "longshot-oberon-3.0.0.zip",
-    "tag": "v3.0.0",
-    "sha256": "5196ae5915d37153e84fffe7eb91df898cef9c0c2f61a345b255a7dee1d68e5e",
+    "version": "4.0.0",
+    "asset": "longshot-oberon-4.0.0.zip",
+    "tag": "v4.0.0",
+    "sha256": "8ee68103d41d307f5fb52ef85d46ecfa52cb1ab8c2b4c63331de6d382b473259",
     "format": "zip",
     "extensions": [
       "nup"
@@ -29,13 +29,19 @@
     "requiredFiles": [
       "image.bin",
       "longshot_shaders.bin",
+      "longshot_env.txt",
       "prompts/External.bfotf",
       "prompts/ps5/textures.bin",
-      "prompts/ps5/hint.bin"
+      "prompts/ps5/hint.bin",
+      "fonts/NotoSansJP-Regular.otf",
+      "fonts/NotoSansKR-Regular.otf",
+      "fonts/NotoSansSC-Regular.otf",
+      "fonts/NotoSansTC-Regular.otf",
+      "fonts/OFL-LICENSE.txt"
     ],
     "mediaDestination": "homebrew/PPSA93339/oot.nup",
-    "install": "Copy homebrew/PPSA93339 to /data/homebrew/ using your PS5 homebrew file manager. Launch Longshot Oberon. The first launch prepares shaders and closes. Launch it again to play.",
-    "detail": "Base PS5 and Slim. Generates PlayStation button prompts from your game."
+    "install": "For a new install, copy homebrew/PPSA93339 to /data/homebrew/ on your PS5. Open Longshot Oberon. The first launch prepares shaders and closes. Open it again to play.\n\nFor an upgrade, close Oberon and open /data/homebrew/PPSA93339/ in your file manager. Merge the new files into that folder, including eboot.bin, fonts/, prompts/ and longshot_env.txt. If you customized longshot_env.txt, compare your edits with the new file first. Keep user/save/, cache/, any lossless/ folder and your longshot_options.ini. You can skip copying oot.nup if the same file is already there.",
+    "detail": "Base PS5 and Slim. Includes PlayStation button prompts and Japanese, Korean and Chinese menu fonts."
   },
   {
     "id": "longshot-ps5",
